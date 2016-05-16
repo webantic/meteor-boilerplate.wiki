@@ -1,3 +1,0 @@
-##Webantic Meteor Development Reference
-
-
