@@ -1,5 +1,3 @@
-##Patterns / Anti-patterns
-
 ###<img src="https://cdn0.iconfinder.com/data/icons/small-n-flat/24/678134-sign-check-128.png" width="22">  **DO:** Leverage collection helpers
 
 Use [dburles:collection-helpers](https://github.com/dburles/meteor-collection-helpers) and define collection helpers.
